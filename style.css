@@ -5,7 +5,7 @@ body {
     color: white;
 }
 
-/* HEADER */
+
 header {
     background: linear-gradient(135deg, #ff0000, #ff7b00);
     padding: 70px 20px;
@@ -24,7 +24,7 @@ header p {
     opacity: 0.9;
 }
 
-/* NAV */
+
 nav {
     background: #1a1a1a;
     text-align: center;
@@ -45,7 +45,7 @@ nav a:hover {
     color: #ff7b00;
 }
 
-/* SECTIONS */
+
 section {
     padding: 60px 20px;
     max-width: 900px;
@@ -58,7 +58,7 @@ h2 {
     font-size: 28px;
 }
 
-/* CARDS */
+
 .card {
     background: #1c1c1c;
     padding: 20px;
@@ -68,7 +68,7 @@ h2 {
     box-shadow: 0 5px 15px rgba(0,0,0,0.4);
 }
 
-/* BUTTON */
+
 button {
     background: linear-gradient(135deg, #ff0000, #ff7b00);
     color: white;
@@ -84,10 +84,97 @@ button:hover {
     transform: scale(1.05);
 }
 
-/* FOOTER */
+
 footer {
     text-align: center;
     padding: 20px;
     background: #000;
     color: #777;
+}
+
+
+
+
+
+section, .card {
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+button {
+    background: linear-gradient(135deg, #ff0000, #ff7b00);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.3s;
+    box-shadow: 0 0 10px #ff7b00;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ff7b00;
+}
+
+
+nav a:hover {
+    color: #ff7b00;
+    text-shadow: 0 0 10px #ff7b00;
+}
+
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 32px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    section {
+        padding: 30px 15px;
+    }
+}
+
+.gallery {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.img-box {
+    flex: 1;
+    min-width: 200px;
+    height: 120px;
+    background: #1c1c1c;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #ff7b00;
+    transition: 0.3s;
+}
+
+.img-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #ff7b00;
+}
+
+#plans .card {
+    border-left: 5px solid gold;
 }
