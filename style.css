@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #ff0000, #ff7b00);
+    padding: 70px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 55px;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 20px;
+    margin-top: 10px;
+    opacity: 0.9;
+}
+
+/* NAV */
+nav {
+    background: #1a1a1a;
+    text-align: center;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff7b00;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+h2 {
+    color: #ff7b00;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* CARDS */
+.card {
+    background: #1c1c1c;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 12px;
+    border-left: 5px solid #ff7b00;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+/* BUTTON */
+button {
+    background: linear-gradient(135deg, #ff0000, #ff7b00);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+    color: #777;
+}
